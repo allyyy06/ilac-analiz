@@ -1,0 +1,55 @@
+/* ── İlaç Analiz Asistanı - Custom CSS ── */
+
+/* Genel uygulama */
+.stApp {
+    max-width: 850px;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Uyarı kutusu */
+.warning-box {
+    background: linear-gradient(135deg, #fff8e1, #fff3cd);
+    border: 2px solid #ffc107;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin: 10px 0;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(255,193,7,0.2);
+}
+
+/* Sonuç kutusu */
+.result-box {
+    background: linear-gradient(135deg, #f0f7ff, #e8f4fd);
+    border-left: 4px solid #0066cc;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin: 10px 0;
+}
+
+/* Metrik kartlar */
+.stMetric {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Butonlar */
+.stButton > button {
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    padding: 0.6rem 1.2rem !important;
+    transition: all 0.2s ease !important;
+}
+.stButton > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+}
+
+/* Mobil uyum */
+@media (max-width: 600px) {
+    .stButton > button { width: 100% !important; }
+    h1 { font-size: 1.5rem !important; }
+    .stColumns { flex-direction: column !important; }
+}
